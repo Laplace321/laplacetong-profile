@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laplacetong | Profile</title>
+    <style>
+        :root {
+            /* 核心配色方案 - 可根据喜好修改 */
+            --bg-color: #f5f5f7;       /* 背景色 */
+            --card-bg: #ffffff;        /* 卡片背景色 */
+            --text-primary: #1d1d1f;   /* 主要文字颜色 */
+            --text-secondary: #86868b; /* 次要文字颜色 */
+            --accent-color: #0071e3;   /* 强调色 (按钮/链接) */
+            --hover-bg: #f2f2f2;       /* 按钮悬停背景 */
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 400px; /* 控制卡片最大宽度，类似手机屏幕 */
+            text-align: center;
+        }
+
+        /* 头像区域 */
+        .profile-section {
+            margin-bottom: 30px;
+        }
+
+        .avatar {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid var(--card-bg);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            margin-bottom: 15px;
+        }
+
+        .name {
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 8px;
+            letter-spacing: -0.5px;
+        }
+
+        .bio {
+            font-size: 15px;
+            color: var(--text-secondary);
+            line-height: 1.5;
+            margin-bottom: 20px;
+            padding: 0 10px;
+        }
+
+        /* 链接列表区域 */
+        .links-section {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .link-card {
+            display: block;
+            background-color: var(--card-bg);
+            padding: 16px 20px;
+            text-decoration: none;
+            color: var(--text-primary);
+            border-radius: 16px;
+            font-weight: 600;
+            transition: all 0.2s ease;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            border: 1px solid rgba(0,0,0,0.05);
+            position: relative;
+        }
+
+        .link-card:hover {
+            transform: scale(1.02);
+            background-color: var(--hover-bg);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        }
+
+        .link-card:active {
+            transform: scale(0.98);
+        }
+
+        /* 社交图标栏 (可选) */
+        .social-icons {
+            margin-top: 30px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .social-icon {
+            width: 24px;
+            height: 24px;
+            fill: var(--text-secondary);
+            transition: fill 0.2s;
+        }
+
+        .social-icon:hover {
+            fill: var(--accent-color);
+        }
+
+        /* 页脚 */
+        .footer {
+            margin-top: 40px;
+            font-size: 12px;
+            color: #d2d2d7;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="profile-section">
+            <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Laplacetong" alt="Laplacetong Avatar" class="avatar">
+            
+            <h1 class="name">Laplacetong</h1>
+            <p class="bio">
+                这里是我的个人简介。热爱技术，分享生活。<br>
+                可以在这里写上您的推特置顶内容或座右铭。
+            </p>
+        </div>
+
+        <div class="links-section">
+            <a href="https://twitter.com/Laplacetong" target="_blank" class="link-card">
+                Twitter / X
+            </a>
+            <a href="#" target="_blank" class="link-card">
+                我的博客 (Blog)
+            </a>
+            <a href="#" target="_blank" class="link-card">
+                GitHub 项目
+            </a>
+            <a href="#" target="_blank" class="link-card">
+                联系我 (Contact)
+            </a>
+        </div>
+
+        <div class="footer">
+            © 2024 Laplacetong. All Rights Reserved.
+        </div>
+    </div>
+
+</body>
+</html>
